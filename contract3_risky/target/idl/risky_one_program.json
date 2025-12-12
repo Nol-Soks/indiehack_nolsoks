@@ -1,0 +1,296 @@
+{
+  "address": "33hVzxEiiWXn43ES3tWSE4kfjLJ6BtmFNU5ZCNtNjeaw",
+  "metadata": {
+    "name": "risky_one_program",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Created with Anchor"
+  },
+  "instructions": [
+    {
+      "name": "claim_principal",
+      "discriminator": [
+        126,
+        115,
+        235,
+        153,
+        162,
+        140,
+        69,
+        171
+      ],
+      "accounts": [
+        {
+          "name": "user",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "risky_one_goal",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  105,
+                  115,
+                  107,
+                  121,
+                  95,
+                  103,
+                  111,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "user"
+              },
+              {
+                "kind": "account",
+                "path": "risky_one_goal.stake_mint",
+                "account": "GoalAccountHighRisk"
+              }
+            ]
+          }
+        },
+        {
+          "name": "user_key",
+          "relations": [
+            "risky_one_goal"
+          ]
+        },
+        {
+          "name": "pda_ata",
+          "writable": true
+        },
+        {
+          "name": "user_ata",
+          "writable": true
+        },
+        {
+          "name": "token_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "create_goal_high_risk",
+      "discriminator": [
+        174,
+        9,
+        183,
+        243,
+        241,
+        160,
+        47,
+        80
+      ],
+      "accounts": [
+        {
+          "name": "user",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "user_ata",
+          "writable": true
+        },
+        {
+          "name": "stake_mint"
+        },
+        {
+          "name": "risky_one_goal",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  105,
+                  115,
+                  107,
+                  121,
+                  95,
+                  103,
+                  111,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "user"
+              },
+              {
+                "kind": "account",
+                "path": "stake_mint"
+              }
+            ]
+          }
+        },
+        {
+          "name": "pda_ata",
+          "writable": true
+        },
+        {
+          "name": "token_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "rent",
+          "address": "SysvarRent111111111111111111111111111111111"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        }
+      ],
+      "args": [
+        {
+          "name": "stake_amount",
+          "type": "u64"
+        },
+        {
+          "name": "goal_end_timestamp",
+          "type": "i64"
+        }
+      ]
+    },
+    {
+      "name": "resolve_goal_high_risk",
+      "discriminator": [
+        150,
+        233,
+        252,
+        252,
+        216,
+        132,
+        98,
+        143
+      ],
+      "accounts": [
+        {
+          "name": "verifier",
+          "signer": true
+        },
+        {
+          "name": "risky_one_goal",
+          "writable": true
+        },
+        {
+          "name": "pda_ata",
+          "writable": true
+        },
+        {
+          "name": "failure_pool_ata",
+          "writable": true
+        },
+        {
+          "name": "user_key",
+          "relations": [
+            "risky_one_goal"
+          ]
+        },
+        {
+          "name": "token_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "clock",
+          "address": "SysvarC1ock11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "is_success",
+          "type": "bool"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "GoalAccountHighRisk",
+      "discriminator": [
+        121,
+        150,
+        59,
+        211,
+        39,
+        149,
+        5,
+        227
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "GoalNotExpired",
+      "msg": "Goal deadline has not yet been reached."
+    },
+    {
+      "code": 6001,
+      "name": "GoalAlreadyResolved",
+      "msg": "Goal has already been resolved."
+    },
+    {
+      "code": 6002,
+      "name": "GoalFailedForfeit",
+      "msg": "Goal failed. Principal is forfeited and cannot be claimed."
+    },
+    {
+      "code": 6003,
+      "name": "PrincipalAlreadyClaimed",
+      "msg": "Principal has already been claimed for this goal."
+    }
+  ],
+  "types": [
+    {
+      "name": "GoalAccountHighRisk",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "user_key",
+            "type": "pubkey"
+          },
+          {
+            "name": "stake_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "staked_amount",
+            "type": "u64"
+          },
+          {
+            "name": "goal_end_timestamp",
+            "type": "i64"
+          },
+          {
+            "name": "is_successful",
+            "type": "bool"
+          },
+          {
+            "name": "claimed",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    }
+  ]
+}

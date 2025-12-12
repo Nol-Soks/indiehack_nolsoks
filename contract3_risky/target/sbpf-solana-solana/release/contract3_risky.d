@@ -1,0 +1,1 @@
+/mnt/c/Users/spars/Desktop/web3/projects/IndieHack/contract3_risky/target/sbpf-solana-solana/release/contract3_risky.so: /mnt/c/Users/spars/Desktop/web3/projects/IndieHack/contract3_risky/programs/contract3_risky/src/lib.rs

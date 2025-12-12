@@ -1,0 +1,41 @@
+[package]
+name = "contract1"
+version = "0.1.0"
+description = "Created with Anchor"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "contract1"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build" , "anchor-spl/idl-build"]
+anchor-debug = []
+custom-heap = []
+custom-panic = []
+
+
+[dependencies]
+anchor-lang = "0.32.1"
+anchor-spl = "0.32.1"
+
+
+[dependencies.risk_free_program]
+path = "../../../contract2/programs/contract2"  # This points to the local folder of the risk_free_program
+features = ["cpi"]
+package = "contract2"
+
+
+
+[dependencies.risky_one_program]
+path = "../../../contract3_risky/programs/contract3_risky"  # This points to the local folder of the risky_one_program
+features = ["cpi"]
+package = "contract3_risky"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }

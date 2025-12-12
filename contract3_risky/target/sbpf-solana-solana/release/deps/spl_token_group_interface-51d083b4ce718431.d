@@ -1,0 +1,10 @@
+/mnt/c/Users/spars/Desktop/web3/projects/IndieHack/contract3_risky/target/sbpf-solana-solana/release/deps/spl_token_group_interface-51d083b4ce718431.so: /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/error.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/instruction.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/state.rs
+
+/mnt/c/Users/spars/Desktop/web3/projects/IndieHack/contract3_risky/target/sbpf-solana-solana/release/deps/libspl_token_group_interface-51d083b4ce718431.rlib: /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/error.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/instruction.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/state.rs
+
+/mnt/c/Users/spars/Desktop/web3/projects/IndieHack/contract3_risky/target/sbpf-solana-solana/release/deps/spl_token_group_interface-51d083b4ce718431.d: /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/error.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/instruction.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/state.rs
+
+/root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/lib.rs:
+/root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/error.rs:
+/root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/instruction.rs:
+/root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-token-group-interface-0.6.0/src/state.rs:
